@@ -5,5 +5,5 @@ This projects requires the following projects being in sibling directories:
 * [Gramma.Optimization](https://github.com/grammophone/Gramma.Optimization)
 * [Gramma.Indexing](https://github.com/grammophone/Gramma.Indexing)
 * [Gramma.Kernels](https://github.com/grammophone/Gramma.Kernels)
-* [Gramma.SVM]https://github.com/grammophone/Gramma.SVM)
+* [Gramma.SVM](https://github.com/grammophone/Gramma.SVM)
 
