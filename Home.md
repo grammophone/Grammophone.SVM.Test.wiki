@@ -1,4 +1,3 @@
-# Grammophone.SVM.Test
 This is a unit test for [Grammophone.SVM](https://github.com/grammophone/Grammophone.SVM).
 
 This projects requires the following projects being in sibling directories:
